@@ -1,0 +1,12 @@
+references:
+  - "https://en.wikipedia.org/wiki/Ford_Transit_Custom"
+
+generations:
+  - name: "First Generation (V362)"
+    start_year: 2012
+    end_year: 2023
+    description: "One-tonne van with EcoBlue diesel engines and, from 2019, a plug-in hybrid with an EcoBoost range extender."
+  - name: "Second Generation (V710)"
+    start_year: 2023
+    end_year: null
+    description: "One-tonne van built with the Volkswagen Transporter T7, with EcoBlue diesel, plug-in hybrid and battery-electric (E-Transit Custom) powertrains."
