@@ -1,0 +1,11 @@
+command_id: 726.72E.222814
+test_cases:
+- expected_values:
+    TCUSTOM_TP_FR: 49.55
+  response: 72E0562281403DF
+- expected_values:
+    TCUSTOM_TP_FR: 51.15
+  response: 72E0562281403FF
+- expected_values:
+    TCUSTOM_TP_FR: 51.4
+  response: '72E056228140404'

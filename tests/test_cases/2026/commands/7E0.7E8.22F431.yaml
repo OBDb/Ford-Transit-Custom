@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F431
+test_cases:
+- expected_values:
+    TCUSTOM_DIST_DTC_CLR: 3651
+  response: 7E80562F4310E43
+- expected_values:
+    TCUSTOM_DIST_DTC_CLR: 4367
+  response: 7E80562F431110F
+- expected_values:
+    TCUSTOM_DIST_DTC_CLR: 5330
+  response: 7E80562F43114D2
+- expected_values:
+    TCUSTOM_DIST_DTC_CLR: 5360
+  response: 7E80562F43114F0

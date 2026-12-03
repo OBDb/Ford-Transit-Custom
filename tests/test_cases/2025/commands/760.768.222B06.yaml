@@ -1,0 +1,17 @@
+command_id: 760.768.222B06
+test_cases:
+- expected_values:
+    TCUSTOM_FR_VSS: 0
+  response: 76804622B0600
+- expected_values:
+    TCUSTOM_FR_VSS: 3
+  response: 76804622B0603
+- expected_values:
+    TCUSTOM_FR_VSS: 7
+  response: 76804622B0607
+- expected_values:
+    TCUSTOM_FR_VSS: 8
+  response: 76804622B0608
+- expected_values:
+    TCUSTOM_FR_VSS: 39
+  response: 76804622B0627

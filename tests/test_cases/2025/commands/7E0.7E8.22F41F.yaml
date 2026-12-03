@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F41F
+test_cases:
+- expected_values:
+    TCUSTOM_RUN_TIME: 1660
+  response: 7E80562F41F067C
+- expected_values:
+    TCUSTOM_RUN_TIME: 1691
+  response: 7E80562F41F069B
+- expected_values:
+    TCUSTOM_RUN_TIME: 1721
+  response: 7E80562F41F06B9
+- expected_values:
+    TCUSTOM_RUN_TIME: 1751
+  response: 7E80562F41F06D7
+- expected_values:
+    TCUSTOM_RUN_TIME: 1780
+  response: 7E80562F41F06F4

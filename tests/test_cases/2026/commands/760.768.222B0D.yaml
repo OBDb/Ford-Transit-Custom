@@ -1,0 +1,26 @@
+command_id: 760.768.222B0D
+test_cases:
+- expected_values:
+    TCUSTOM_BRK_FL_P: 0
+  response: 76805622B0D0000
+- expected_values:
+    TCUSTOM_BRK_FL_P: 1
+  response: 76805622B0D0001
+- expected_values:
+    TCUSTOM_BRK_FL_P: 3
+  response: 76805622B0D0003
+- expected_values:
+    TCUSTOM_BRK_FL_P: 5
+  response: 76805622B0D0005
+- expected_values:
+    TCUSTOM_BRK_FL_P: 16
+  response: 76805622B0D0010
+- expected_values:
+    TCUSTOM_BRK_FL_P: 19
+  response: 76805622B0D0013
+- expected_values:
+    TCUSTOM_BRK_FL_P: 65534
+  response: 76805622B0DFFFE
+- expected_values:
+    TCUSTOM_BRK_FL_P: 65535
+  response: 76805622B0DFFFF

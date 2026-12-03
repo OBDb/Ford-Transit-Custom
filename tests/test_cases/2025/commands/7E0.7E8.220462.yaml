@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220462
+test_cases:
+- expected_values:
+    TCUSTOM_WGDC: 0
+  response: '7E8056204620000'
+- expected_values:
+    TCUSTOM_WGDC: 4.32739
+  response: 7E805620462058A
+- expected_values:
+    TCUSTOM_WGDC: 6.75964
+  response: 7E80562046208A7
+- expected_values:
+    TCUSTOM_WGDC: 7.62939
+  response: 7E80562046209C4

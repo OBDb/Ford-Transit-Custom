@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220604
+test_cases:
+- expected_values:
+    TCUSTOM_PCM_A_C_REFRIG_P: 309
+  response: '7E8056206040135'
+- expected_values:
+    TCUSTOM_PCM_A_C_REFRIG_P: 313
+  response: '7E8056206040139'
+- expected_values:
+    TCUSTOM_PCM_A_C_REFRIG_P: 321
+  response: '7E8056206040141'
+- expected_values:
+    TCUSTOM_PCM_A_C_REFRIG_P: 330
+  response: 7E805620604014A

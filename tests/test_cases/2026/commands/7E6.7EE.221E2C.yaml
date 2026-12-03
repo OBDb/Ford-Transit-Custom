@@ -1,0 +1,11 @@
+command_id: 7E6.7EE.221E2C
+test_cases:
+- expected_values:
+    TCUSTOM_PRI_MOTOR_RPM: 0
+  response: 7EE05621E2C0000
+- expected_values:
+    TCUSTOM_PRI_MOTOR_RPM: 1532
+  response: 7EE05621E2C05FC
+- expected_values:
+    TCUSTOM_PRI_MOTOR_RPM: -129
+  response: 7EE05621E2CFF7F

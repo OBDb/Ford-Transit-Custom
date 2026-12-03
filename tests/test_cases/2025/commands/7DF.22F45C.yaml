@@ -1,0 +1,14 @@
+command_id: 7DF.22F45C
+test_cases:
+- expected_values:
+    TCUSTOM_EOT_7DF: 74
+  response: 7E80462F45C72
+- expected_values:
+    TCUSTOM_EOT_7DF: 75
+  response: 7E80462F45C73
+- expected_values:
+    TCUSTOM_EOT_7DF: 76
+  response: 7E80462F45C74
+- expected_values:
+    TCUSTOM_EOT_7DF: 77
+  response: 7E80462F45C75

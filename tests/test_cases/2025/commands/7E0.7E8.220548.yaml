@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220548
+test_cases:
+- expected_values:
+    TCUSTOM_LPFP_ACT: 66.93644
+  response: 7E805620548039B
+- expected_values:
+    TCUSTOM_LPFP_ACT: 67.08148
+  response: 7E805620548039D
+- expected_values:
+    TCUSTOM_LPFP_ACT: 67.154
+  response: 7E805620548039E
+- expected_values:
+    TCUSTOM_LPFP_ACT: 67.37157
+  response: 7E80562054803A1

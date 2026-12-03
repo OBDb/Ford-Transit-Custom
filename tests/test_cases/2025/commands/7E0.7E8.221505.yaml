@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221505
+test_cases:
+- expected_values:
+    TCUSTOM_VSS_HD: 0
+  response: '7E8056215050000'
+- expected_values:
+    TCUSTOM_VSS_HD: 4.65625
+  response: '7E8056215050254'
+- expected_values:
+    TCUSTOM_VSS_HD: 8.3125
+  response: '7E8056215050428'
+- expected_values:
+    TCUSTOM_VSS_HD: 8.82812
+  response: 7E805621505046A
+- expected_values:
+    TCUSTOM_VSS_HD: 36.77344
+  response: '7E8056215051263'

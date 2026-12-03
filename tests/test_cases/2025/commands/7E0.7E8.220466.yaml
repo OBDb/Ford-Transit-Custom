@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.220466
+test_cases:
+- expected_values:
+    TCUSTOM_TIP_DES_ABS: 14.6004
+  response: 7E805620466338C
+- expected_values:
+    TCUSTOM_TIP_DES_ABS: 14.62917
+  response: 7E80562046633A6
+- expected_values:
+    TCUSTOM_TIP_DES_ABS: 14.6856
+  response: 7E80562046633D9
+- expected_values:
+    TCUSTOM_TIP_DES_ABS: 14.78517
+  response: '7E8056204663433'
+- expected_values:
+    TCUSTOM_TIP_DES_ABS: 15.22332
+  response: 7E80562046635BF

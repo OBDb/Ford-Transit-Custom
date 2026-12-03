@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F40B
+test_cases:
+- expected_values:
+    TCUSTOM_MAP: 13.7787
+  response: 7E80462F40B5F
+- expected_values:
+    TCUSTOM_MAP: 14.50389
+  response: 7E80462F40B64
+- expected_values:
+    TCUSTOM_MAP: 14.93901
+  response: 7E80462F40B67
+- expected_values:
+    TCUSTOM_MAP: 15.37413
+  response: 7E80462F40B6A
+- expected_values:
+    TCUSTOM_MAP: 16.09932
+  response: 7E80462F40B6F
