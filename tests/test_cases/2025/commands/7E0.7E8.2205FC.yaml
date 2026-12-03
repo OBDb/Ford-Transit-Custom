@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2205FC
+test_cases:
+- expected_values:
+    TCUSTOM_PCM_CYL_HEAD_T_SENS_2_RAW: 75.46875
+  response: 7E8056205FC12DE
+- expected_values:
+    TCUSTOM_PCM_CYL_HEAD_T_SENS_2_RAW: 76.0625
+  response: 7E8056205FC1304
+- expected_values:
+    TCUSTOM_PCM_CYL_HEAD_T_SENS_2_RAW: 76.26562
+  response: 7E8056205FC1311
+- expected_values:
+    TCUSTOM_PCM_CYL_HEAD_T_SENS_2_RAW: 77.46875
+  response: 7E8056205FC135E

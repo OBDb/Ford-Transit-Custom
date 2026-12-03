@@ -1,0 +1,11 @@
+command_id: 7E6.7EE.22481D
+test_cases:
+- expected_values:
+    TCUSTOM_PRIMARY_MOTOR_V: 341.9
+  response: 7EE0562481D0D5B
+- expected_values:
+    TCUSTOM_PRIMARY_MOTOR_V: 358.3
+  response: 7EE0562481D0DFF
+- expected_values:
+    TCUSTOM_PRIMARY_MOTOR_V: 358.4
+  response: 7EE0562481D0E00

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F404
+test_cases:
+- expected_values:
+    TCUSTOM_ENG_LOAD_PCT: 0
+  response: 7E80462F40400
+- expected_values:
+    TCUSTOM_ENG_LOAD_PCT: 7.05882
+  response: 7E80462F40412
+- expected_values:
+    TCUSTOM_ENG_LOAD_PCT: 11.37255
+  response: 7E80462F4041D
+- expected_values:
+    TCUSTOM_ENG_LOAD_PCT: 11.76471
+  response: 7E80462F4041E
+- expected_values:
+    TCUSTOM_ENG_LOAD_PCT: 20.39216
+  response: 7E80462F40434

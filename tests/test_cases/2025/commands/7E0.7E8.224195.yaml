@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.224195
+test_cases:
+- expected_values:
+    TCUSTOM_DTE_DISP: 555.2
+  response: 7E80562419515B0
+- expected_values:
+    TCUSTOM_DTE_DISP: 555.3
+  response: 7E80562419515B1
+- expected_values:
+    TCUSTOM_DTE_DISP: 555.5
+  response: 7E80562419515B3

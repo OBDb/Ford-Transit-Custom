@@ -1,0 +1,11 @@
+command_id: 7E6.7EE.22481C
+test_cases:
+- expected_values:
+    TCUSTOM_PRI_MOTOR_TQ: 0
+  response: 7EE0562481C0000
+- expected_values:
+    TCUSTOM_PRI_MOTOR_TQ: -17.9
+  response: 7EE0562481CFF4D
+- expected_values:
+    TCUSTOM_PRI_MOTOR_TQ: -0.1
+  response: 7EE0562481CFFFF

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F4A6
+test_cases:
+- expected_values:
+    TCUSTOM_PCM_VEH_ODO: 11157
+  response: 7E80762F4A60001B3D2
+- expected_values:
+    TCUSTOM_PCM_VEH_ODO: 11161.2
+  response: 7E80762F4A60001B3FC
+- expected_values:
+    TCUSTOM_PCM_VEH_ODO: 11161.7
+  response: 7E80762F4A60001B401
+- expected_values:
+    TCUSTOM_PCM_VEH_ODO: 12864
+  response: 7E80762F4A60001F680

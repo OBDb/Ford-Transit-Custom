@@ -1,0 +1,17 @@
+command_id: 7E1.7E9.221E1C
+test_cases:
+- expected_values:
+    TCUSTOM_ATF_T_VAR_4: 66.25
+  response: 7E905621E1C0424
+- expected_values:
+    TCUSTOM_ATF_T_VAR_4: 66.625
+  response: 7E905621E1C042A
+- expected_values:
+    TCUSTOM_ATF_T_VAR_4: 66.9375
+  response: 7E905621E1C042F
+- expected_values:
+    TCUSTOM_ATF_T_VAR_4: 67.25
+  response: 7E905621E1C0434
+- expected_values:
+    TCUSTOM_ATF_T_VAR_4: 67.5
+  response: 7E905621E1C0438

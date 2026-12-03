@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F443
+test_cases:
+- expected_values:
+    TCUSTOM_ENG_LOAD_ACT: 83.52941
+  response: 7E80562F44300D5
+- expected_values:
+    TCUSTOM_ENG_LOAD_ACT: 84.70588
+  response: 7E80562F44300D8
+- expected_values:
+    TCUSTOM_ENG_LOAD_ACT: 88.62745
+  response: 7E80562F44300E2
+- expected_values:
+    TCUSTOM_ENG_LOAD_ACT: 98.03922
+  response: 7E80562F44300FA

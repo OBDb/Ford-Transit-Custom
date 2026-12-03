@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22038F
+test_cases:
+- expected_values:
+    TCUSTOM_ECT: 69.67188
+  response: 7E80562038F116B
+- expected_values:
+    TCUSTOM_ECT: 69.85938
+  response: 7E80562038F1177
+- expected_values:
+    TCUSTOM_ECT: 69.96875
+  response: 7E80562038F117E
+- expected_values:
+    TCUSTOM_ECT: 71.35938
+  response: 7E80562038F11D7

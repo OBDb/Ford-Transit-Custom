@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2203DC
+test_cases:
+- expected_values:
+    TCUSTOM_HPFP_DES: 31480
+  response: 7E8056203DC0C4C
+- expected_values:
+    TCUSTOM_HPFP_DES: 35980
+  response: 7E8056203DC0E0E
+- expected_values:
+    TCUSTOM_HPFP_DES: 40440
+  response: 7E8056203DC0FCC
+- expected_values:
+    TCUSTOM_HPFP_DES: 40500
+  response: 7E8056203DC0FD2
+- expected_values:
+    TCUSTOM_HPFP_DES: 44660
+  response: 7E8056203DC1172

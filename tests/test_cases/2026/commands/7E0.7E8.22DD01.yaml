@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22DD01
+test_cases:
+- expected_values:
+    TCUSTOM_ODO_7E0: 11157
+  response: 7E80662DD01002B95
+- expected_values:
+    TCUSTOM_ODO_7E0: 11244
+  response: 7E80662DD01002BEC
+- expected_values:
+    TCUSTOM_ODO_7E0: 12836
+  response: 7E80662DD01003224
